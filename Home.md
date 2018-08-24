@@ -1,12 +1,10 @@
  1: Git Hub 
 
-    Go to www.github.com and create your github account and create repositories and then clone repositories. 
+    Go to www.github.com and create your github account and create repositories and then clone repositories.
 
-![](https://github.com/AnushaPalla/ASE-Lab- 
-Assignments/blob/cda5a3b6025c61cea8300b79522fe5991d835a72/Lab1/Documentation/Git%20Hub.png)
+![](https://github.com/AnushaPalla/ASE-Lab-Assignments/blob/cda5a3b6025c61cea8300b79522fe5991d835a72/Lab1/Documentation/Git%20Hub.png) 
 
-    ![](https://github.com/AnushaPalla/ASE-Lab- 
-     Assignments/blob/cda5a3b6025c61cea8300b79522fe5991d835a72/Lab1/Documentation/Git%20Hub%201.png)
+
 2: Zen Hub
 
     Go to www.zenhub.io and click on add zenhub to github, and then login to github account,after login grant the 
